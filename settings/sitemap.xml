@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<url>
+  <loc>https://venugopal.rf.gd/</loc>
+</url>
+<url>
+  <loc>https://venugopal.rf.gd/blog/</loc>
+</url>
+<url>
+  <loc>http://venugopal.rf.gd/</loc>
+</url>
+<url>
+  <loc>http://venugopal.rf.gd/blog/</loc>
+</url>
+<url>
+  <loc>http://venugopal.rf.gd/setting/</loc>
+</url>
+<url>
+  <loc>http://venugopal.rf.gd/signin/</loc>
+</url>
+<url>
+  <loc>http://venugopal.rf.gd/login/</loc>
+</url>
+
+
+
+
+
+
+
+
+
+<!--Blog Posts-->
+<url>
+  <loc>http://venugopal.rf.gd/desktop-assistant-in-python/</loc>
+</url>
+<url>
+  <loc>http://venugopal.rf.gd/screen-recorder-in-python/</loc>
+</url>
+<url>
+  <loc>http://venugopal.rf.gd/browser-in-python/</loc>
+</url>
+</urlset>

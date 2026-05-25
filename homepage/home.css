@@ -1,0 +1,361 @@
+/* Google Fonts 1 */
+
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+
+/* font-family: 'Righteous', cursive; */
+
+
+/* Google fonts 2 */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Righteous&display=swap');
+
+/* font-family: 'Press Start 2P', cursive; */
+
+
+/* Google Fonts 3 */
+
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Press+Start+2P&family=Righteous&display=swap');
+
+/* font-family: 'Aldrich', sans-serif; */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Preloader */
+.preloaderarea{
+    height: 100vh;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    display: flex;
+    margin: auto;
+    background: white;
+    width: 100%;
+    z-index: 100;
+}
+
+/* Nav styles */
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    top: -100vh;
+    left: 0;
+    width: 100vw;
+}
+
+.menu li {
+    background-image: linear-gradient(60deg, #29323c 0%, #485563 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform .3s ease-in-out;
+    height: 100vh;
+    width: 20vw;
+}
+
+.menu li a {
+    color: #fff;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.menu li a:hover {
+    text-decoration: underline;
+}
+
+.menu li:nth-of-type(2) {
+    transition-delay: .025s;
+}
+
+.menu li:nth-of-type(3) {
+    transition-delay: .05s;
+}
+
+.menu li:nth-of-type(4) {
+    transition-delay: .075s;
+}
+
+.menu li:nth-of-type(5) {
+    transition-delay: .1s;
+}
+
+.menu.open li {
+    transform: translateY(100vh);
+}
+
+@media (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+        top: 0;
+        left: -100vw;
+    }
+    .menu li {
+        height: 20vh;
+        width: 100vw;
+    }
+    .menu.open li {
+        transform: translateX(100vw);
+    }
+}
+
+
+/* Hamburger menu */
+
+.hamburger {
+    background-color: #fff;
+    border-radius: 50%;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    border: 0;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+}
+
+.hamburger:focus {
+    outline: 0;
+}
+
+.hamburger .line {
+    background-color: #000;
+    display: block;
+    margin: 4px auto;
+    height: 2px;
+    width: 20px;
+    transition: all .1s ease-in;
+}
+
+.hamburger.open .line:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+}
+
+.hamburger.open .line:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.open .line:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+}
+
+
+/* Sign in and log in */
+
+#signin {
+    position: fixed;
+    top: 25px;
+    right: 9%;
+    font-family: 'Press Start 2P', cursive;
+    text-decoration: none;
+    font-size: 13px;
+    color: black;
+    background-color: rgb(255, 145, 0);
+    padding: 10px;
+    border-radius: 25px;
+}
+
+#signin:hover {
+    background-color: rgb(255, 145, 0);
+    color: rgb(255, 255, 255)
+}
+
+#login {
+    position: fixed;
+    top: 25px;
+    right: 20%;
+    font-family: 'Press Start 2P', cursive;
+    text-decoration: none;
+    font-size: 13px;
+    color: rgb(207, 207, 207);
+    /* background-color: blue; */
+    padding: 10px;
+}
+
+#login:hover {
+    color: rgb(151, 151, 151);
+}
+
+@media(max-width: 987px) {
+    #login {
+        display: none;
+    }
+    #signin {
+        right: 20%;
+    }
+}
+
+@media(max-width: 370px) {
+    #signin {
+        right: 25%;
+        display: none;
+    }
+}
+
+
+/* Firstbox */
+
+.firstbox {
+    height: 120vh;
+    background-color: rgb(238, 238, 238);
+    background: url(../images/lapbackground.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 120vh;
+    background-color: rgb(0, 0, 0);
+    /* background-blend-mode: luminosity; */
+    z-index: -2;
+}
+
+.transperent {
+    position: absolute;
+    top: 0;
+    background-color: white;
+    height: 100vh;
+    width: 100%;
+    /* opacity: 0.5; */
+    z-index: -1;
+}
+
+.wlcmimg {
+    margin: auto;
+    padding-top: 70px;
+}
+
+.wlcmimg img {
+    display: block;
+    margin: auto;
+    border: 5px solid rgb(97, 97, 97);
+    border-radius: 50%;
+    height: 125px;
+}
+
+.welcometext1 {
+    text-align: center;
+    font-size: 25px;
+    font-family: 'Press Start 2P', cursive;
+    color: rgb(255, 145, 0);
+    line-height: 2;
+}
+
+.welcometext2 {
+    text-align: center;
+    font-family: 'Aldrich', sans-serif;
+    color: whitesmoke;
+}
+
+
+/* buttons */
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 23%;
+    margin: auto;
+}
+
+.homebtn {
+    /* width: 20%; */
+    border: 0;
+    margin: 5px;
+    padding: 5px;
+    background: none;
+    font-size: 20px;
+    color: white;
+    border: 2px solid transparent;
+}
+
+.homebtn:hover {
+    /* background-color: lightblue; */
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+@media(max-width: 390px) {
+    .buttons {
+        width: 50%;
+    }
+}
+
+.secondbox {
+    /* height: 100vh; */
+    background-color: whitesmoke;
+}
+
+.secondboxmainheading {
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Press Start 2P', cursive;
+    color: rgb(255, 145, 0);
+    line-height: 2;
+}
+
+.secondsubheading {
+    text-align: center;
+    display: block;
+    font-size: large;
+    font-weight: 900;
+    color: black;
+}
+
+.projects {
+    text-align: center;
+    width: 40vw;
+    border: 2px solid orange;
+    height: 400px;
+    margin: 20px;
+    border-radius: 20px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+.projects h1 {
+    padding: 20px;
+}
+
+.projects a {
+    margin: 50px;
+    text-decoration: none;
+    border: 2px solid rgb(255, 145, 0);
+    padding: 10px;
+    border-radius: 10px;
+    color: rgb(255, 145, 0);
+}
+
+.projects a:hover {
+    background-color: rgb(255, 145, 0);
+    color: white;
+    text-decoration: none;
+}
+
+.imagesection {
+    border-bottom: 2px solid rgb(255, 145, 0);
+    background-color: rgb(180, 180, 180);
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+@media(max-width: 727px) {
+    .projects {
+        width: 80vw;
+    }
+    .projects:hover {
+        width: 80vw;
+    }
+}
+
+.projects:hover {
+    position: relative;
+    width: 50vw;
+    /* height: 450px; */
+    transition: 0.6s;
+}

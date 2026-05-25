@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Projects - Venugopal Bedar</title>
+
+
+    <!-- Linking Javascript -->
+    <!-- <script src="navbar.js" type="text/javascript"></script> -->
+    <style>
+        /* Nav styles */
+        
+        .menu ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            position: fixed;
+            top: -100vh;
+            left: 0;
+            width: 100vw;
+        }
+        
+        .menu li {
+            background-image: linear-gradient(60deg, #29323c 0%, #485563 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: transform .3s ease-in-out;
+            height: 100vh;
+            width: 20vw;
+        }
+        
+        .menu li a {
+            color: #fff;
+            letter-spacing: 2px;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        
+        .menu li a:hover {
+            text-decoration: underline;
+        }
+        
+        .menu li:nth-of-type(2) {
+            transition-delay: .025s;
+        }
+        
+        .menu li:nth-of-type(3) {
+            transition-delay: .05s;
+        }
+        
+        .menu li:nth-of-type(4) {
+            transition-delay: .075s;
+        }
+        
+        .menu li:nth-of-type(5) {
+            transition-delay: .1s;
+        }
+        
+        .menu.open li {
+            transform: translateY(100vh);
+        }
+        
+        @media (max-width: 768px) {
+            .menu ul {
+                flex-direction: column;
+                top: 0;
+                left: -100vw;
+            }
+            .menu li {
+                height: 20vh;
+                width: 100vw;
+            }
+            .menu.open li {
+                transform: translateX(100vw);
+            }
+        }
+        /* Hamburger menu */
+        
+        .hamburger {
+            background-color: #fff;
+            border-radius: 50%;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            border: 0;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+        }
+        
+        .hamburger:focus {
+            outline: 0;
+        }
+        
+        .hamburger .line {
+            background-color: #000;
+            display: block;
+            margin: 4px auto;
+            height: 2px;
+            width: 20px;
+            transition: all .1s ease-in;
+        }
+        
+        .hamburger.open .line:nth-child(1) {
+            transform: translateY(6px) rotate(45deg);
+        }
+        
+        .hamburger.open .line:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.open .line:nth-child(3) {
+            transform: translateY(-6px) rotate(-45deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Me</a></li>
+                <li><a href="#">Contact Me</a></li>
+                <li><a href="#">Join Discussion</a></li>
+                <li><a href="#">Explore</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger">
+		<span class="line"></span>
+		<span class="line"></span>
+		<span class="line"></span>
+	</button>
+    </div>
+
+
+    <h1>Explore My Python Projects</h1>
+    <ul>
+        <li><a href="desktop_assistant.php">Desktop Assistant</a></li>
+        <li><a href="bird_game.php">Bird Game</a></li>
+        <li><a href="snake_game.php">Snake Game</a></li>
+        <li><a href="browser.php">Own Browser</a></li>
+        <li><a href="calculator.php">Calculator</a></li>
+        <li><a href="face_detector.php">Face Detector</a></li>
+        <li><a href="minecraft.php">Minecraft</a></li>
+        <li><a href="typing_test.php">Typing Test</a></li>
+    </ul>
+
+</body>
+
+<Script>
+    const hamburger = document.querySelector('.hamburger');
+    const menu = document.querySelector('.menu');
+
+    hamburger.addEventListener('click', () => {
+        toggleClasses();
+    });
+
+
+    function toggleClasses() {
+        hamburger.classList.toggle('open');
+        menu.classList.toggle('open');
+    }
+
+    // setTimeout(toggleClasses, 150);
+    // setTimeout(toggleClasses, 1500);
+</Script>
+
+</html>

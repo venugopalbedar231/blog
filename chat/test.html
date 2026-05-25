@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: rgb(235, 235, 235);
+
+        }
+        #main-heading{
+            text-align: center;
+            margin-top: 10vh;
+            color: orange;
+        }
+        #sub-heading{
+
+        }
+        .form{
+            display: block;
+            text-align: center;
+            margin-top: 54px;
+            
+        }
+        .form input{
+            padding: 5px;
+        }
+        .form button{
+            padding: 5px;
+        }
+        .form-1{
+
+        }
+        .form-2{
+            margin-top: 10vh;
+        }
+        #inputinform{
+            border-top-left-radius: 20px;
+            border-bottom-left-radius: 20px;
+            outline: none;
+        }
+        #buttoninform{
+            border-top-right-radius: 20px;
+            border-bottom-right-radius: 20px;
+            outline: none;
+            background-color: orange;
+        }
+        #buttoninfrom:hover{
+            background-color: rgb(148, 97, 2);
+            /* transition: 1s; */
+        }
+        .list-group{
+            margin: auto;
+            width: 80%;
+        }
+    </style>
+</head>
+<body>
+<h1 id="main-heading">Programming Discussion</h1>
+<form action="claim.php" method="POST" class="form form-1">
+    <h2 id="sub-heading">Create your own Discussion</h2>
+    <input type="text" name="room" id="inputinform" placeholder="create the discussion" autocomplete="off">
+    <button id="buttoninform">Create Discussion</button>
+    </form>
+    
+    <br>
+    </div>
+    <form action="" method="POST" class="form form-2">
+    <h2>Join Discussion</h2>
+    <input type="text" name="search" id="inputinform" autocomplete="off" placeholder="Find the Discussion" id="search" onkeyup="searchFun()" autocomplete="off">
+    <input type="submit" value="Find" name="find" id="buttoninform">
+    </form>
+    <br>
+    <div class="list-group">
+        <a href="#" class="list-group-item list-group-item-action " aria-current="true">
+            The First link item
+        </a>
+        <a href="#" class="list-group-item list-group-item-action">A second link item</a>
+        <a href="#" class="list-group-item list-group-item-action">A third link item</a>
+        <a href="#" class="list-group-item list-group-item-action">A fourth link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        <a href="#" class="list-group-item list-group-item-action " tabindex="-1" aria-disabled="true">A disabled link item</a>
+        </div>
+</body>
+</html>

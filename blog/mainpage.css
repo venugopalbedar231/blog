@@ -1,0 +1,29 @@
+body{
+    background-color: #f4f4f4;
+}
+article{
+    width: 50%;
+    margin: auto;
+    display: block;
+    background-color: white;
+    padding: 20px;
+}
+@media(max-width: 1041px){
+    article{
+        width: 70%;
+    }
+}
+@media(max-width: 700px){
+    article{
+        width: 90%;
+    }
+}
+/* #navbarNavDropdown{
+    display: flex;
+} */
+/* .rightnav{
+    justify-content: right;
+} */
+img{
+    min-width: 100%;
+}

@@ -1,0 +1,43 @@
+body{
+    background-image: url("Images/solarsystem2.jpg");
+    background-size: 100% 100vh;
+}
+.mainbtn{
+    position: absolute !important;
+    border: none !important;
+}
+.sunbtn{
+    top: 50vh;
+}
+.mercurybtn{
+    bottom: 41vh;
+    left: 12.5%;
+}
+.venusbtn{
+    top: 37vh;
+    left: 18%;
+}
+.earthbtn{
+    bottom: 41vh;
+    left: 23.5%;
+}
+.marsbtn{
+    top: 52vh;
+    left: 28.3%;
+}
+.jupiterbtn{
+    top: 65vh;
+    left: 41%;
+}
+.saturnbtn{
+    top: 62vh;
+    left: 62%;
+}
+.uranusbtn{
+    top: 62vh;
+    left: 77%;
+}
+.naptunebtn{
+    top: 55vh;
+    left: 87%;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Toggle</title>
+    <link rel="stylesheet/scss" href="css/main.scss" type="text/css">
+</head>
+
+<body>
+    <!-- Lorem ipsum dolor sit amet, consectetur adipisicing elit. Delectus recusandae, quaerat explicabo quae aliquid inventore dolores voluptas. Assumenda sed ipsum, praesentium mollitia, dolorum repudiandae facilis deserunt nemo accusamus nesciunt adipisci
+    error libero expedita velit fuga reiciendis sequi. Nobis amet et consequatur totam in mollitia ducimus, autem architecto distinctio incidunt! Repellat totam unde nam amet delectus aliquid! Est, officia! Distinctio aspernatur delectus reiciendis, repellat
+    tempore voluptatem odio quod enim, minima voluptatibus libero fuga maiores quia amet fugit fugiat recusandae, quos quae soluta quam? Sint culpa sed asperiores ratione amet laboriosam quae. -->
+    <script src="https://cdn.jsdelivr.net/npm/darkmode-js@1.5.7/lib/darkmode-js.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        const options = {
+            bottom: '64px', // default: '32px'
+            right: '32px', // default: '32px'
+            left: 'unset', // default: 'unset'
+            time: '0.5s', // default: '0.3s'
+            mixColor: '#fff', // default: '#fff'
+            backgroundColor: '#fff', // default: '#fff'
+            buttonColorDark: '#100f2c', // default: '#100f2c'
+            buttonColorLight: '#fff', // default: '#fff'
+            saveInCookies: false, // default: true,
+            label: '🌓', // default: ''
+            autoMatchOsTheme: true // default: true
+        }
+
+        const darkmode = new Darkmode(options);
+        darkmode.showWidget();
+    </script>
+</body>
+
+</html>
